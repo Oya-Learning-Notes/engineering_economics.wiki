@@ -29,8 +29,8 @@ We noticed that the **second part of the formula is actually a Geometric Series*
 
 $$
 \begin{aligned}
-rest(n) =& (1+i)^nQ - m \frac{1 - (1+i)^n}{-i} \\
-=& (1+i)^nQ + m \frac{1 - (1+i)^n}{i}
+rest(n) &= (1+i)^nQ - m \frac{1 - (1+i)^n}{-i} \\
+&= (1+i)^nQ + m \frac{1 - (1+i)^n}{i}
 \end{aligned}
 $$
 
@@ -57,7 +57,7 @@ Or:
 
 $$
 \begin{aligned}
-&= Q \frac{i(F/P,i,n)}{(F/P, i, n) -1}
+m &= Q \frac{i(F/P,i,n)}{(F/P, i, n) -1}
 \end{aligned}
 $$
 
