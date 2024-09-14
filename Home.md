@@ -1,0 +1,1 @@
+This wiki serves as a notebook for Engineering Economics subject.
